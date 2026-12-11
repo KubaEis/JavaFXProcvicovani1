@@ -87,7 +87,7 @@ public class HelloController {
         Alert alert = new Alert(Alert.AlertType.INFORMATION);
         alert.setTitle("O aplikaci");
         alert.setHeaderText("Evidence knih");
-        alert.setContentText("Autor: Jakub");
+        alert.setContentText("Autor: Jakub a Dan");
         alert.showAndWait();
     }
 
